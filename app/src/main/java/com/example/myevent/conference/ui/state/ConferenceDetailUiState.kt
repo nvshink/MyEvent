@@ -1,10 +1,6 @@
 package com.example.myevent.conference.ui.state
 
-import com.example.domain.conference.model.image.ConferenceImageModel
 import com.example.domain.conference.model.ConferenceModel
-import com.example.domain.conference.model.status.ConferenceStatus
-import com.example.domain.conference.model.type.ConferenceTypeModel
-import java.time.LocalDate
 
 interface ConferenceDetailUiState {
     val conference: ConferenceModel?

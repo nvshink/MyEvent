@@ -1,6 +1,5 @@
 package com.example.data.conference.network.service
 
-import com.example.data.conference.network.response.result.conference.ConferenceListItemResponse
 import com.example.data.conference.network.response.ConferencesListResponse
 import com.example.data.conference.network.response.result.conference.ConferenceItemResponse
 import com.example.data.generic.network.response.PageResponse

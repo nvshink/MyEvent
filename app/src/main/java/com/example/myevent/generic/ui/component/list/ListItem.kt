@@ -1,6 +1,5 @@
 package com.example.myevent.generic.ui.component.list
 
-import android.graphics.pdf.models.ListItem
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
