@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мои мероприятия</string>
+    <string name="icon_error_description">Иконка ошибки</string>
+    <string name="conferences_screen_title">Конференции</string>
+    <string name="empty_screen_title_character">Выберите конферецию чтобы посмотреть больше.</string>
+    <string name="empty_screen_icon_description_conference">Иконка календаря</string>
+    <string name="empty_list_icon_description_conference">Пустой лист</string>
+    <string name="empty_list_title_conferences">Мы не нашли данных</string>
+    <string name="button_refresh_label">Обновить</string>
+    <string name="day_one">День</string>
+    <string name="day_few">Дня</string>
+    <string name="day_many">Дней</string>
+    <string name="button_registration_label">Регистрация</string>
+    <string name="title_about_event">О событии</string>
+</resources>

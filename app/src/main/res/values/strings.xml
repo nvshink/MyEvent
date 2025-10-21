@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name" translatable="false">MyEvent</string>
+    <string name="icon_error_description">Error icon</string>
+    <string name="conferences_screen_title">Conferences</string>
+    <string name="empty_screen_title_character">Choice conference for view more information.</string>
+    <string name="empty_screen_icon_description_conference">Calendar icon</string>
+    <string name="empty_list_icon_description_conference">Empty list</string>
+    <string name="empty_list_title_conferences">We not found the data.</string>
+    <string name="button_refresh_label">Refresh</string>
+    <string name="day_one">Day</string>
+    <string name="day_few">Days</string>
+    <string name="day_many">Days</string>
+    <string name="button_registration_label">Registration</string>
+    <string name="title_about_event">About event</string>
+</resources>
